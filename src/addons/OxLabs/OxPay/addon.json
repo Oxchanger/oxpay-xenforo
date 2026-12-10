@@ -1,0 +1,26 @@
+{
+  "legacy_addon_id": "",
+  "title": "OxPay Crypto Payment Gateway",
+  "description": "Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, ERC-20), USDC, TON, SOL, BTC and more in XenForo 2.2/2.3 via OxPay (Non-Custodial Direct Wallet or Custodial Vault).",
+  "version_id": 1000070,
+  "version_string": "1.0.0",
+  "dev": "OxWallet / OxLabs",
+  "dev_url": "https://oxwallet.app/oxpay",
+  "faq_url": "https://oxwallet.app/oxpay",
+  "support_url": "https://github.com/Oxchanger/oxpay-xenforo/issues",
+  "extra_urls": {
+    "OxPay": "https://oxwallet.app/oxpay",
+    "GitHub": "https://github.com/Oxchanger/oxpay-xenforo"
+  },
+  "require": {
+    "XF": [
+      2020070,
+      "XenForo 2.2.0+"
+    ],
+    "php": [
+      "7.4.0",
+      "PHP 7.4.0+"
+    ]
+  },
+  "icon": "fa-coins"
+}

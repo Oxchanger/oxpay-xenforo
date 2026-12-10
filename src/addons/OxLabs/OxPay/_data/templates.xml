@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <template type="admin" title="payment_profile_oxpay" version_id="1000070" version_string="1.0.0"><![CDATA[<xf:textboxrow name="options[api_url]" value="{{ $profile.options.api_url ?: 'https://oxwallet.app' }}"
+    label="OxPay API Base URL"
+    explain="Default: https://oxwallet.app" />
+
+<xf:textboxrow name="options[api_key]" value="{$profile.options.api_key}" type="password"
+    label="OxPay API Key (X-OxPay-Key)"
+    explain="Paste your Live (oxp_live_...) or Sandbox (oxp_test_...) API key from OxWallet -&gt; OxPay." />
+
+<xf:textboxrow name="options[webhook_secret]" value="{$profile.options.webhook_secret}" type="password"
+    label="Webhook Secret (HMAC-SHA256)"
+    explain="HMAC-SHA256 secret used to verify X-OxPay-Signature webhook headers. Configure your OxPay Webhook URL to: {$xf.options.boardUrl}/payment_callback.php?_xfProvider=oxpay" />
+
+<xf:selectrow name="options[custody_mode]" value="{$profile.options.custody_mode}"
+    label="Custody Mode"
+    explain="Choose whether payments settle directly to your non-custodial wallet or your OxPay merchant vault.">
+    <xf:option value="">Use Store Default</xf:option>
+    <xf:option value="non_custodial">Non-Custodial (Direct to Merchant Wallet)</xf:option>
+    <xf:option value="custodial">Custodial (OxPay Merchant Vault)</xf:option>
+</xf:selectrow>]]></template>
+</templates>
